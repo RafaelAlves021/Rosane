@@ -1,0 +1,208 @@
+/* Configurações Gerais e Tipografia Moderna */
+:root {
+    --primary-color: #126b40;
+    --primary-hover: #0e5432;
+    --accent-light: #e8f5e9;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+    --bg-light: #f8fafc;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text-dark);
+    background-color: #ffffff;
+    padding-top: 80px;
+    overflow-x: hidden;
+}
+
+/* Utilitários de Cores e Tipografia */
+.fw-extrabold {
+    font-weight: 800;
+}
+
+.text-primary-custom {
+    color: var(--primary-color) !important;
+}
+
+.bg-light-subtle {
+    background-color: var(--bg-light) !important;
+}
+
+.bg-success-subtle {
+    background-color: var(--accent-light) !important;
+}
+
+.badge-custom {
+    background-color: var(--accent-light);
+    color: var(--primary-color);
+    font-size: 0.85rem;
+}
+
+/* Botões Personalizados */
+.btn-primary-custom {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+    transform: translateY(-2px);
+}
+
+.btn-outline-custom {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+    background-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-custom:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Navbar */
+.navbar {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.brand-icon-box {
+    width: 38px;
+    height: 38px;
+    background-color: var(--primary-color);
+}
+
+.navbar-nav .nav-link {
+    color: var(--text-dark);
+    transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover, .navbar-nav .nav-link.active {
+    color: var(--primary-color);
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 70%);
+}
+
+.hero-main-card {
+    border: 1px solid rgba(18, 107, 64, 0.1);
+    box-shadow: 0 20px 40px rgba(18, 107, 64, 0.08) !important;
+    transition: transform 0.3s ease;
+}
+
+.hero-main-card:hover {
+    transform: translateY(-5px);
+}
+
+.hero-placeholder-bg {
+    background: linear-gradient(135deg, #f7fee7 0%, #ecfdf5 100%);
+}
+
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Cards e Elementos */
+.shadow-card {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04) !important;
+    border: 1px solid rgba(0, 0, 0, 0.03) !important;
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover, .plan-card:hover, .testimonial-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(18, 107, 64, 0.08) !important;
+}
+
+.feature-icon {
+    width: 70px;
+    height: 70px;
+}
+
+/* Card Popular / Terceira Idade */
+.popular-plan-card {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 15px 35px rgba(18, 107, 64, 0.12) !important;
+    transform: scale(1.02);
+}
+
+@media (max-width: 991px) {
+    .popular-plan-card {
+        transform: scale(1);
+    }
+}
+
+/* Operadoras Cards */
+.operator-badge-card {
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    transition: all 0.3s ease;
+}
+
+.operator-badge-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(18, 107, 64, 0.08) !important;
+}
+
+/* Acordeão FAQ */
+.accordion-button:not(.collapsed) {
+    background-color: var(--accent-light);
+    color: var(--primary-color);
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: var(--primary-color);
+}
+
+/* Botão Flutuante de WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 32px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.whatsapp-float:hover {
+    background-color: #20ba5a;
+    color: #FFF;
+    transform: scale(1.1) rotate(5deg);
+}
+/* Configurações da Marca Tipográfica (Wordmark) */
+.brand-title {
+    font-size: 1.25rem;
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+}
+
+.brand-subtitle {
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    letter-spacing: 0.8px;
+}

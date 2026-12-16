@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rosane Alves | Consultoria de Planos de Saúde e Seguros</title>
+    
+    <!-- Favicon Profissional -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23126b40%22/><text x=%2250%22 y=%2265%22 font-size=%2245%22 font-family=%22sans-serif%22 font-weight=%22bold%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>RA</text></svg>">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Estilos Personalizados -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho / Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm py-2">
+        <div class="container">
+            <!-- Logotipo Tipográfico Profissional (Wordmark Corporativo) -->
+            <a class="navbar-brand d-flex flex-column text-decoration-none py-1" href="#">
+                <span class="fw-extrabold text-primary-custom brand-title">Rosane Alves</span>
+                <span class="brand-subtitle text-uppercase">Consultoria em Saúde & Seguros</span>
+            </a>
+            
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-lg-center gap-1">
+                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#sobre">Sobre Mim</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#planos">Planos</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#operadoras">Operadoras</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#depoimentos">Depoimentos</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#faq">Dúvidas</a></li>
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a class="btn btn-primary-custom text-white rounded-pill px-4 shadow-sm fw-semibold" href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Gostaria%20de%20saber%20mais%20sobre%20planos%20de%20saúde." target="_blank">
+                            <i class="fa-brands fa-whatsapp me-2"></i>Falar no WhatsApp
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção Principal (Hero Section) -->
+    <header id="inicio" class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <div class="badge-custom mb-3 d-inline-flex align-items-center px-3 py-2 rounded-pill fw-semibold">
+                        <i class="fa-solid fa-shield-halved me-2 text-success"></i> Consultoria Especializada e Humana
+                    </div>
+                    <h1 class="display-4 fw-extrabold text-dark mb-4 lh-tight">Sua saúde em mãos seguras, com quem realmente se importa.</h1>
+                    <p class="lead text-secondary mb-4">Esqueça os robôs e o atendimento impessoal. Tenha um acompanhamento exclusivo, transparente e especializado do início ao fim com Rosane Alves.</p>
+                    <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3">
+                        <a href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Gostaria%20de%20uma%20consultoria%20personalizada." target="_blank" class="btn btn-primary-custom btn-lg rounded-pill shadow text-white fw-semibold px-4">
+                            <i class="fa-brands fa-whatsapp me-2"></i>Quero Atendimento Humano
+                        </a>
+                        <a href="#planos" class="btn btn-outline-custom btn-lg rounded-pill fw-semibold px-4">Conhecer Planos</a>
+                    </div>
+                    <div class="mt-4 pt-3 d-flex align-items-center justify-content-center justify-content-lg-start gap-4 text-secondary small">
+                        <div><i class="fa-solid fa-check text-success me-1"></i> Análise Gratuita</div>
+                        <div><i class="fa-solid fa-check text-success me-1"></i> Sem Burocracia</div>
+                        <div><i class="fa-solid fa-check text-success me-1"></i> Pós-Venda Ativo</div>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="hero-card-wrapper position-relative">
+                        <div class="card border-0 shadow-lg p-3 rounded-4 bg-white hero-main-card">
+                            <div class="ratio ratio-4x3 bg-light rounded-3 d-flex align-items-center justify-content-center text-muted overflow-hidden position-relative">
+                                <div class="hero-placeholder-bg w-100 h-100 d-flex flex-column align-items-center justify-content-center p-4">
+                                    <div class="icon-circle mb-3 shadow-sm fw-bold text-success fs-2">
+                                        RA
+                                    </div>
+                                    <h5 class="fw-bold text-dark mb-1">Rosane Alves</h5>
+                                    <p class="text-secondary small mb-0">Corretora Especializada</p>
+                                </div>
+                            </div>
+                            <div class="card-body text-start pt-4 px-2">
+                                <div class="d-flex align-items-center mb-2">
+                                    <div class="text-warning small me-2">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <span class="text-muted small fw-semibold">+ de 10 anos de experiência</span>
+                                </div>
+                                <p class="text-secondary fst-italic small mb-0">"Minha missão é encontrar o plano perfeito que caiba no seu bolso e ofereça a segurança que sua família merece."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção: Por que escolher meu atendimento? -->
+    <section id="sobre" class="py-5 bg-light-subtle">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="text-success fw-bold text-uppercase tracking-wider small">Diferenciais Exclusivos</span>
+                <h2 class="fw-bold text-dark mt-1">Por que escolher meu atendimento?</h2>
+                <p class="text-secondary">Pilares construídos para garantir total tranquilidade para você e sua família</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-card p-4 rounded-4 text-center feature-card">
+                        <div class="feature-icon bg-success-subtle text-success rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4">
+                            <i class="fa-solid fa-headset fa-xl"></i>
+                        </div>
+                        <h4 class="h5 fw-bold text-dark mb-3">Zero Robôs, 100% Humano</h4>
+                        <p class="text-secondary mb-0">Você fala diretamente comigo em todas as etapas, tirando dúvidas com clareza, empatia e sem burocracia digital.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-card p-4 rounded-4 text-center feature-card">
+                        <div class="feature-icon bg-success-subtle text-success rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4">
+                            <i class="fa-solid fa-file-shield fa-xl"></i>
+                        </div>
+                        <h4 class="h5 fw-bold text-dark mb-3">Portabilidade & Carências</h4>
+                        <p class="text-secondary mb-0">Orientações precisas para aproveitar carências anteriores e realizar a portabilidade com total segurança jurídica e da ANS.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-card p-4 rounded-4 text-center feature-card">
+                        <div class="feature-icon bg-success-subtle text-success rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4">
+                            <i class="fa-solid fa-hand-holding-heart fa-xl"></i>
+                        </div>
+                        <h4 class="h5 fw-bold text-dark mb-3">Suporte no Pós-Venda</h4>
+                        <p class="text-secondary mb-0">O compromisso não acaba após a assinatura. Estou sempre à disposição para reajustes, orientações de uso e suporte contínuo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Planos -->
+    <section id="planos" class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="text-success fw-bold text-uppercase tracking-wider small">Soluções Sob Medida</span>
+                <h2 class="fw-bold text-dark mt-1">Planos de Saúde e Seguros</h2>
+                <p class="text-secondary">Opções completas desenhadas para perfis individuais, seniores e empresariais</p>
+            </div>
+            <div class="row g-4 align-items-stretch">
+                <!-- Pessoa Física / Famílias -->
+                <div class="col-lg-4">
+                    <div class="card h-100 border-0 shadow-card rounded-4 p-4 d-flex flex-column plan-card">
+                        <div class="mb-3">
+                            <span class="badge bg-light text-success fw-semibold px-3 py-2 rounded-pill">Individual e Familiar</span>
+                            <h3 class="h4 fw-bold text-dark mt-3">Pessoa Física</h3>
+                        </div>
+                        <p class="text-secondary small">Proteção completa para quem você ama, com ampla rede credenciada de hospitais, clínicas e laboratórios.</p>
+                        <hr class="text-muted opacity-25 my-4">
+                        <ul class="list-unstyled mb-4 small">
+                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Atendimento nacional ou regional</li>
+                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Opções com ou sem coparticipação</li>
+                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Ampla rede de referência</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <a href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Quero%20saber%20sobre%20planos%20Pessoa%20Física." target="_blank" class="btn btn-outline-custom w-100 rounded-pill py-2 fw-semibold">Consultar Opções</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Terceira Idade -->
+                <div class="col-lg-4">
+                    <div class="card h-100 border-2 border-success shadow-lg rounded-4 p-4 d-flex flex-column position-relative bg-white popular-plan-card">
+                        <div class="popular-badge position-absolute top-0 start-50 translate-middle badge rounded-pill bg-success px-3 py-2 shadow-sm fw-semibold">
+                            <i class="fa-solid fa-fire me-1"></i> Mais Procurado
+                        </div>
+                        <div class="mb-3 mt-2">
+                            <span class="badge bg-success-subtle text-success fw-semibold px-3 py-2 rounded-pill">Especial Terceira Idade</span>
+                            <h3 class="h4 fw-bold text-dark mt-3">Melhor Idade com Cuidado</h3>
+                        </div>
+                        <p class="text-secondary small">Orientação especializada, sem letras miúdas, focada em planos seniores de excelência (Med Senior, Prevent Senior, entre outros).</p>
+                        <hr class="text-muted opacity-25 my-4">
+                        <ul class="list-unstyled mb-4 small">
+                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Geriatria e suporte dedicado</li>
+                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Avaliação clara de reajustes</li>
+                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Acompanhamento humanizado em carências</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <a href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Gostaria%20de%20orientação%20sobre%20planos%20para%20terceira%20idade." target="_blank" class="btn btn-primary-custom text-white w-100 rounded-pill py-2 shadow-sm fw-semibold">Conversar com a Corretora</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Empresas / PME -->
+                <div class="col-lg-4">
+                    <div class="card h-100 border-0 shadow-card rounded-4 p-4 d-flex flex-column plan-card">
+                        <div class="mb-3">
+                            <span class="badge bg-light text-success fw-semibold px-3 py-2 rounded-pill">Corporativo / PME</span>
+                            <h3 class="h4 fw-bold text-dark mt-3">Empresas / MEI</h3>
+                        </div>
+                        <p class="text-secondary small">Valorize sua equipe ou seu negócio com planos empresariais vantajosos, custos otimizados e excelente cobertura.</p>
+                        <hr class="text-muted opacity-25 my-4">
+                        <ul class="list-unstyled mb-4 small">
+                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>A partir de 2 vidas (MEI / CNPJ)</li>
+                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Redução expressiva de carências</li>
+                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Excelente custo-benefício</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <a href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Quero%20cotação%20para%20plano%20empresarial." target="_blank" class="btn btn-outline-custom w-100 rounded-pill py-2 fw-semibold">Solicitar Cotação</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Operadoras -->
+    <section id="operadoras" class="py-5 bg-light-subtle">
+        <div class="container py-4 text-center">
+            <span class="text-success fw-bold text-uppercase tracking-wider small">Parceiras Oficiais</span>
+            <h2 class="fw-bold text-dark mt-1 mb-3">Operadoras de Confiança</h2>
+            <p class="text-secondary mb-5 mx-auto" style="max-width: 600px;">Trabalho diretamente com as melhores e mais conceituadas operadoras do mercado brasileiro para garantir total segurança.</p>
+            
+            <div class="row row-cols-2 row-cols-md-4 g-4 align-items-center justify-content-center">
+                <div class="col">
+                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
+                        <span class="text-success">Bradesco Saúde</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
+                        <span class="text-success">SulAmérica</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
+                        <span class="text-success">Porto Seguro</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
+                        <span class="text-success">Amil</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
+                        <span class="text-success">Assim Saúde</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
+                        <span class="text-success">Hapvida</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
+                        <span class="text-success">Med Senior</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
+                        <span class="text-success">Prevent Senior</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Depoimentos -->
+    <section id="depoimentos" class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="text-success fw-bold text-uppercase tracking-wider small">Histórias Reais</span>
+                <h2 class="fw-bold text-dark mt-1">O Que Dizem Nossos Clientes</h2>
+                <p class="text-secondary">Depoimentos de quem confiou em nosso trabalho e consultoria</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-card p-4 rounded-4 testimonial-card">
+                        <div class="text-warning mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-secondary fst-italic mb-4">"A atenção que recebi da Rosane foi impecável. Consegui mudar meu plano para a terceira idade sem complicações e com total clareza em todas as explicações."</p>
+                        <h6 class="fw-bold text-dark mb-0">Dona Maria Helena</h6>
+                        <small class="text-muted">Cliente da Terceira Idade</small>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-card p-4 rounded-4 testimonial-card">
+                        <div class="text-warning mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-secondary fst-italic mb-4">"Excelente profissional! Nos ajudou a escolher o melhor plano familiar cabendo perfeitamente no nosso orçamento. Recomendo de olhos fechados."</p>
+                        <h6 class="fw-bold text-dark mb-0">Carlos Eduardo e Família</h6>
+                        <small class="text-muted">Plano Familiar</small>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-card p-4 rounded-4 testimonial-card">
+                        <div class="text-warning mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-secondary fst-italic mb-4">"Contratamos o plano PME com a Rosane e o suporte foi rápido e direto. Nada de robôs demorados. Atendimento nota 10!"</p>
+                        <h6 class="fw-bold text-dark mb-0">Renata Souza</h6>
+                        <small class="text-muted">Empresária PME</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Perguntas Frequentes (FAQ) -->
+    <section id="faq" class="py-5 bg-light-subtle">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="text-success fw-bold text-uppercase tracking-wider small">Tire Suas Dúvidas</span>
+                <h2 class="fw-bold text-dark mt-1">Perguntas Frequentes</h2>
+                <p class="text-secondary">Esclareça os principais pontos sobre contratação, carências e portabilidade</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion shadow-card rounded-4 overflow-hidden border-0" id="faqAccordion">
+                        <!-- Pergunta 1 -->
+                        <div class="accordion-item border-0 border-bottom">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button fw-semibold py-3 px-4 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                    Como funciona a portabilidade de carências?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary px-4 py-3">
+                                    A portabilidade permite que você mude de plano de saúde sem precisar cumprir novas carências, desde que o plano atual seja compatível e você cumpra os requisitos da ANS. Eu faço toda essa análise técnica de forma totalmente gratuita para você!
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Pergunta 2 -->
+                        <div class="accordion-item border-0 border-bottom">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed fw-semibold py-3 px-4 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                    Quais documentos são necessários para contratar um plano familiar?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary px-4 py-3">
+                                    Normalmente são necessários: RG, CPF e Comprovante de Residência do titular, além da certidão de nascimento ou casamento para dependentes. Entre em contato pelo WhatsApp para receber a lista personalizada e detalhada.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Pergunta 3 -->
+                        <div class="accordion-item border-0">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed fw-semibold py-3 px-4 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                                    Existe plano de saúde empresarial para MEI?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary px-4 py-3">
+                                    Sim! O MEI (Microempreendedor Individual) pode contratar planos empresariais a partir de 2 vidas (geralmente o titular mais um dependente ou funcionário), com preços significativamente mais vantajosos que os planos individuais.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé e Contato -->
+    <footer class="footer-section bg-dark text-white py-5">
+        <div class="container pt-3">
+            <div class="row gy-4 justify-content-between">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold text-white mb-2">Rosane Alves</h5>
+                    <p class="text-white-50 small mb-4">Consultoria especializada em planos de saúde e seguros com foco em atendimento humanizado, transparente e dedicado a proteger você e quem você ama.</p>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3 text-white">Navegação</h6>
+                    <ul class="list-unstyled text-white-50 small">
+                        <li class="mb-2"><a href="#inicio" class="text-decoration-none text-white-50">Início</a></li>
+                        <li class="mb-2"><a href="#sobre" class="text-decoration-none text-white-50">Sobre Mim</a></li>
+                        <li class="mb-2"><a href="#planos" class="text-decoration-none text-white-50">Planos</a></li>
+                        <li class="mb-2"><a href="#operadoras" class="text-decoration-none text-white-50">Operadoras</a></li>
+                        <li class="mb-2"><a href="#depoimentos" class="text-decoration-none text-white-50">Depoimentos</a></li>
+                        <li class="mb-2"><a href="#faq" class="text-decoration-none text-white-50">Dúvidas Frequentes</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-3 text-white">Contato Direto</h6>
+                    <p class="text-white-50 small mb-2"><i class="fa-solid fa-phone me-2 text-success"></i>(21) 96454-1016</p>
+                    <p class="text-white-50 small mb-3"><i class="fa-solid fa-envelope me-2 text-success"></i>enasoralves@hotmail.com</p>
+                    <a href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" class="btn btn-success btn-sm rounded-pill px-4 fw-semibold shadow-sm">
+                        <i class="fa-brands fa-whatsapp me-2"></i>Abrir WhatsApp
+                    </a>
+                </div>
+            </div>
+            <hr class="border-secondary opacity-25 my-4">
+            <div class="text-center text-white-50 small">
+                <p class="mb-0">&copy; 2026 Rosane Alves - Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante de WhatsApp -->
+    <a href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Estou%20no%20site%20e%20gostaria%20de%20tirar%20dúvidas." class="whatsapp-float shadow-lg" target="_blank" title="Fale comigo no WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Script Personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>
