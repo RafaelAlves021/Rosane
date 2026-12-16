@@ -1,413 +1,501 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rosane Alves | Consultoria de Planos de Saúde e Seguros</title>
-    
-    <!-- Favicon Profissional -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23126b40%22/><text x=%2250%22 y=%2265%22 font-size=%2245%22 font-family=%22sans-serif%22 font-weight=%22bold%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>RA</text></svg>">
-
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- FontAwesome para Ícones -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Estilos Personalizados -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rosane Alves | Corretora de Planos de Saúde</title>
+  <meta name="description" content="Compare planos de saúde individuais, familiares, empresariais e para idosos com a orientação de Rosane Alves. Solicite sua cotação pelo WhatsApp.">
+  <meta name="theme-color" content="#087f5b">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rosane Alves | Consultoria em Saúde &amp; Seguros">
+  <meta property="og:description" content="Compare planos de saúde para você, sua família ou sua empresa. Fale diretamente com Rosane Alves pelo WhatsApp.">
+  <!-- Ao usar domínio próprio, ajuste os endereços absolutos do Open Graph. -->
+  <meta property="og:url" content="https://rafaelalves021.github.io/Rosane/">
+  <meta property="og:image" content="https://rafaelalves021.github.io/Rosane/assets/images/familia-em-casa-1000.webp">
+  <meta property="og:image:alt" content="Pais sorrindo com a filha em casa">
+  <link rel="icon" href="assets/icons/ra.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rosane Alves",
+    "jobTitle": "Corretora de planos de saúde",
+    "telephone": "+5521964541016",
+    "email": "enasoralves@hotmail.com",
+    "knowsAbout": ["Planos de saúde", "Seguros"]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip" href="#inicio">Pular para o conteúdo</a>
+  <header class="header">
+    <div class="wrap header-row">
+      <a class="brand" href="#inicio">
+        <img src="assets/icons/ra.svg" width="66" height="52" alt="">
+        <span>Rosane Alves<small>Consultoria em Saúde &amp; Seguros</small></span>
+      </a>
+      <nav class="navigation" aria-label="Principal">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#planos">Planos</a>
+        <a href="#operadoras">Operadoras</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <a class="btn header-contact" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg> Falar no WhatsApp</a>
+      <a class="mobile-quote btn" href="#cotacao" hidden>Cotar meu plano <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      <button type="button" id="menu-open" class="round" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu" hidden><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg></button>
+    </div>
+    <dialog id="menu" aria-labelledby="menu-title">
+      <div class="menu-title">
+        <strong id="menu-title">Menu</strong>
+        <button type="button" class="round" id="menu-close" aria-label="Fechar menu" autofocus><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button>
+      </div>
+      <div id="mobile-links"></div>
+      <a class="btn" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg> Falar no WhatsApp</a>
+    </dialog>
+  </header>
 
-    <!-- Cabeçalho / Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm py-2">
-        <div class="container">
-            <!-- Logotipo Tipográfico Profissional (Wordmark Corporativo) -->
-            <a class="navbar-brand d-flex flex-column text-decoration-none py-1" href="#">
-                <span class="fw-extrabold text-primary-custom brand-title">Rosane Alves</span>
-                <span class="brand-subtitle text-uppercase">Consultoria em Saúde & Seguros</span>
-            </a>
-            
-            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav align-items-lg-center gap-1">
-                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#inicio">Início</a></li>
-                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#sobre">Sobre Mim</a></li>
-                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#planos">Planos</a></li>
-                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#operadoras">Operadoras</a></li>
-                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#depoimentos">Depoimentos</a></li>
-                    <li class="nav-item"><a class="nav-link px-3 fw-medium" href="#faq">Dúvidas</a></li>
-                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
-                        <a class="btn btn-primary-custom text-white rounded-pill px-4 shadow-sm fw-semibold" href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Gostaria%20de%20saber%20mais%20sobre%20planos%20de%20saúde." target="_blank">
-                            <i class="fa-brands fa-whatsapp me-2"></i>Falar no WhatsApp
-                        </a>
-                    </li>
-                </ul>
-            </div>
+  <main id="inicio" tabindex="-1">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="wrap hero-layout">
+        <div class="intro">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-shield-check"></use></svg> Consultoria personalizada em planos de saúde</p>
+          <h1 id="titulo">O plano de saúde<br> certo para <em>você<br> e sua <span>família.</span></em></h1>
+          <p class="lead">Compare opções com a orientação de Rosane Alves e encontre um plano que combine com suas necessidades e seu orçamento.</p>
+          <div class="actions">
+            <a class="btn" href="#cotacao">Solicitar minha cotação <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            <a class="btn outline" href="#planos">Conhecer os planos <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"></use></svg></a>
+          </div>
         </div>
-    </nav>
-
-    <!-- Seção Principal (Hero Section) -->
-    <header id="inicio" class="hero-section d-flex align-items-center">
-        <div class="container">
-            <div class="row align-items-center gy-5">
-                <div class="col-lg-6 text-center text-lg-start">
-                    <div class="badge-custom mb-3 d-inline-flex align-items-center px-3 py-2 rounded-pill fw-semibold">
-                        <i class="fa-solid fa-shield-halved me-2 text-success"></i> Consultoria Especializada e Humana
-                    </div>
-                    <h1 class="display-4 fw-extrabold text-dark mb-4 lh-tight">Sua saúde em mãos seguras, com quem realmente se importa.</h1>
-                    <p class="lead text-secondary mb-4">Esqueça os robôs e o atendimento impessoal. Tenha um acompanhamento exclusivo, transparente e especializado do início ao fim com Rosane Alves.</p>
-                    <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3">
-                        <a href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Gostaria%20de%20uma%20consultoria%20personalizada." target="_blank" class="btn btn-primary-custom btn-lg rounded-pill shadow text-white fw-semibold px-4">
-                            <i class="fa-brands fa-whatsapp me-2"></i>Quero Atendimento Humano
-                        </a>
-                        <a href="#planos" class="btn btn-outline-custom btn-lg rounded-pill fw-semibold px-4">Conhecer Planos</a>
-                    </div>
-                    <div class="mt-4 pt-3 d-flex align-items-center justify-content-center justify-content-lg-start gap-4 text-secondary small">
-                        <div><i class="fa-solid fa-check text-success me-1"></i> Análise Gratuita</div>
-                        <div><i class="fa-solid fa-check text-success me-1"></i> Sem Burocracia</div>
-                        <div><i class="fa-solid fa-check text-success me-1"></i> Pós-Venda Ativo</div>
-                    </div>
-                </div>
-                <div class="col-lg-6 text-center">
-                    <div class="hero-card-wrapper position-relative">
-                        <div class="card border-0 shadow-lg p-3 rounded-4 bg-white hero-main-card">
-                            <div class="ratio ratio-4x3 bg-light rounded-3 d-flex align-items-center justify-content-center text-muted overflow-hidden position-relative">
-                                <div class="hero-placeholder-bg w-100 h-100 d-flex flex-column align-items-center justify-content-center p-4">
-                                    <div class="icon-circle mb-3 shadow-sm fw-bold text-success fs-2">
-                                        RA
-                                    </div>
-                                    <h5 class="fw-bold text-dark mb-1">Rosane Alves</h5>
-                                    <p class="text-secondary small mb-0">Corretora Especializada</p>
-                                </div>
-                            </div>
-                            <div class="card-body text-start pt-4 px-2">
-                                <div class="d-flex align-items-center mb-2">
-                                    <div class="text-warning small me-2">
-                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                                    </div>
-                                    <span class="text-muted small fw-semibold">+ de 10 anos de experiência</span>
-                                </div>
-                                <p class="text-secondary fst-italic small mb-0">"Minha missão é encontrar o plano perfeito que caiba no seu bolso e ofereça a segurança que sua família merece."</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="hero-art">
+          <div class="portrait-shape">
+            <img class="family" src="assets/images/familia-em-casa-1000.webp"
+              srcset="assets/images/familia-em-casa-640.webp 640w, assets/images/familia-em-casa-1000.webp 1000w, assets/images/familia-em-casa-1400.webp 1400w"
+              sizes="(min-width: 1350px) 580px, (min-width: 900px) 43vw, (min-width: 600px) 520px, 88vw"
+              fetchpriority="high" width="1000" height="1063" alt="Filha abraçando os pais enquanto os três sorriem em casa">
+          </div>
+          <span class="seal" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="48" height="48" fill="none">
+              <path d="M24 3C19 7 12 9 6 10v13c0 11 9 18 18 22 9-4 18-11 18-22V10C36 9 29 7 24 3Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+              <path d="M24 33c-3-3-10-7-10-12a5.6 5.6 0 0 1 10-3.6A5.6 5.6 0 0 1 34 21c0 5-7 9-10 12Z" fill="currentColor"/>
+            </svg>
+          </span>
+          <a class="personal" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer" aria-label="Atendimento direto com Rosane Alves pelo WhatsApp">
+            <img src="assets/images/rosane-perfil.webp" alt="" width="56" height="56">
+            <span>Atendimento direto <strong>com Rosane Alves</strong></span>
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+          </a>
         </div>
-    </header>
-
-    <!-- Seção: Por que escolher meu atendimento? -->
-    <section id="sobre" class="py-5 bg-light-subtle">
-        <div class="container py-4">
-            <div class="text-center mb-5">
-                <span class="text-success fw-bold text-uppercase tracking-wider small">Diferenciais Exclusivos</span>
-                <h2 class="fw-bold text-dark mt-1">Por que escolher meu atendimento?</h2>
-                <p class="text-secondary">Pilares construídos para garantir total tranquilidade para você e sua família</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-card p-4 rounded-4 text-center feature-card">
-                        <div class="feature-icon bg-success-subtle text-success rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4">
-                            <i class="fa-solid fa-headset fa-xl"></i>
-                        </div>
-                        <h4 class="h5 fw-bold text-dark mb-3">Zero Robôs, 100% Humano</h4>
-                        <p class="text-secondary mb-0">Você fala diretamente comigo em todas as etapas, tirando dúvidas com clareza, empatia e sem burocracia digital.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-card p-4 rounded-4 text-center feature-card">
-                        <div class="feature-icon bg-success-subtle text-success rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4">
-                            <i class="fa-solid fa-file-shield fa-xl"></i>
-                        </div>
-                        <h4 class="h5 fw-bold text-dark mb-3">Portabilidade & Carências</h4>
-                        <p class="text-secondary mb-0">Orientações precisas para aproveitar carências anteriores e realizar a portabilidade com total segurança jurídica e da ANS.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-card p-4 rounded-4 text-center feature-card">
-                        <div class="feature-icon bg-success-subtle text-success rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4">
-                            <i class="fa-solid fa-hand-holding-heart fa-xl"></i>
-                        </div>
-                        <h4 class="h5 fw-bold text-dark mb-3">Suporte no Pós-Venda</h4>
-                        <p class="text-secondary mb-0">O compromisso não acaba após a assinatura. Estou sempre à disposição para reajustes, orientações de uso e suporte contínuo.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+        <ul class="benefits">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-headset"></use></svg> <span>Atendimento<br> personalizado</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-clipboard-check"></use></svg> <span>Orientação na<br> contratação</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-hand-heart"></use></svg> <span>Suporte após<br> a contratação</span></li>
+        </ul>
+      </div>
     </section>
 
-    <!-- Seção de Planos -->
-    <section id="planos" class="py-5 bg-white">
-        <div class="container py-4">
-            <div class="text-center mb-5">
-                <span class="text-success fw-bold text-uppercase tracking-wider small">Soluções Sob Medida</span>
-                <h2 class="fw-bold text-dark mt-1">Planos de Saúde e Seguros</h2>
-                <p class="text-secondary">Opções completas desenhadas para perfis individuais, seniores e empresariais</p>
-            </div>
-            <div class="row g-4 align-items-stretch">
-                <!-- Pessoa Física / Famílias -->
-                <div class="col-lg-4">
-                    <div class="card h-100 border-0 shadow-card rounded-4 p-4 d-flex flex-column plan-card">
-                        <div class="mb-3">
-                            <span class="badge bg-light text-success fw-semibold px-3 py-2 rounded-pill">Individual e Familiar</span>
-                            <h3 class="h4 fw-bold text-dark mt-3">Pessoa Física</h3>
-                        </div>
-                        <p class="text-secondary small">Proteção completa para quem você ama, com ampla rede credenciada de hospitais, clínicas e laboratórios.</p>
-                        <hr class="text-muted opacity-25 my-4">
-                        <ul class="list-unstyled mb-4 small">
-                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Atendimento nacional ou regional</li>
-                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Opções com ou sem coparticipação</li>
-                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Ampla rede de referência</li>
-                        </ul>
-                        <div class="mt-auto">
-                            <a href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Quero%20saber%20sobre%20planos%20Pessoa%20Física." target="_blank" class="btn btn-outline-custom w-100 rounded-pill py-2 fw-semibold">Consultar Opções</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Terceira Idade -->
-                <div class="col-lg-4">
-                    <div class="card h-100 border-2 border-success shadow-lg rounded-4 p-4 d-flex flex-column position-relative bg-white popular-plan-card">
-                        <div class="popular-badge position-absolute top-0 start-50 translate-middle badge rounded-pill bg-success px-3 py-2 shadow-sm fw-semibold">
-                            <i class="fa-solid fa-fire me-1"></i> Mais Procurado
-                        </div>
-                        <div class="mb-3 mt-2">
-                            <span class="badge bg-success-subtle text-success fw-semibold px-3 py-2 rounded-pill">Especial Terceira Idade</span>
-                            <h3 class="h4 fw-bold text-dark mt-3">Melhor Idade com Cuidado</h3>
-                        </div>
-                        <p class="text-secondary small">Orientação especializada, sem letras miúdas, focada em planos seniores de excelência (Med Senior, Prevent Senior, entre outros).</p>
-                        <hr class="text-muted opacity-25 my-4">
-                        <ul class="list-unstyled mb-4 small">
-                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Geriatria e suporte dedicado</li>
-                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Avaliação clara de reajustes</li>
-                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Acompanhamento humanizado em carências</li>
-                        </ul>
-                        <div class="mt-auto">
-                            <a href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Gostaria%20de%20orientação%20sobre%20planos%20para%20terceira%20idade." target="_blank" class="btn btn-primary-custom text-white w-100 rounded-pill py-2 shadow-sm fw-semibold">Conversar com a Corretora</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Empresas / PME -->
-                <div class="col-lg-4">
-                    <div class="card h-100 border-0 shadow-card rounded-4 p-4 d-flex flex-column plan-card">
-                        <div class="mb-3">
-                            <span class="badge bg-light text-success fw-semibold px-3 py-2 rounded-pill">Corporativo / PME</span>
-                            <h3 class="h4 fw-bold text-dark mt-3">Empresas / MEI</h3>
-                        </div>
-                        <p class="text-secondary small">Valorize sua equipe ou seu negócio com planos empresariais vantajosos, custos otimizados e excelente cobertura.</p>
-                        <hr class="text-muted opacity-25 my-4">
-                        <ul class="list-unstyled mb-4 small">
-                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>A partir de 2 vidas (MEI / CNPJ)</li>
-                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Redução expressiva de carências</li>
-                            <li class="mb-3 text-secondary"><i class="fa-solid fa-check text-success me-2"></i>Excelente custo-benefício</li>
-                        </ul>
-                        <div class="mt-auto">
-                            <a href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Quero%20cotação%20para%20plano%20empresarial." target="_blank" class="btn btn-outline-custom w-100 rounded-pill py-2 fw-semibold">Solicitar Cotação</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="section operators" id="operadoras" aria-labelledby="operators-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="operators-title">Conheça as <em>operadoras de saúde</em></h2>
+          <p>Consulte as opções disponíveis para o seu perfil e sua região.</p>
         </div>
+        <div class="brands reveal">
+          <a class="carrier" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer" aria-label="Consultar Bradesco Saúde pelo WhatsApp">
+            <img src="assets/logos/bradesco-saude.svg" class="bradesco-saude" width="176" height="74" alt="" loading="lazy">
+            <span>Bradesco Saúde <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+          </a>
+          <a class="carrier" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer" aria-label="Consultar SulAmérica pelo WhatsApp">
+            <img src="assets/logos/sulamerica.png" class="sulamerica" width="176" height="74" alt="" loading="lazy">
+            <span>SulAmérica <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+          </a>
+          <a class="carrier" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer" aria-label="Consultar Porto Seguro pelo WhatsApp">
+            <img src="assets/logos/porto-seguro.svg" class="porto-seguro" width="176" height="74" alt="" loading="lazy">
+            <span>Porto Seguro <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+          </a>
+          <a class="carrier" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer" aria-label="Consultar Amil pelo WhatsApp">
+            <img src="assets/logos/amil.png" class="amil" width="176" height="74" alt="" loading="lazy">
+            <span>Amil <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+          </a>
+          <a class="carrier" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer" aria-label="Consultar Assim Saúde pelo WhatsApp">
+            <img src="assets/logos/assim-saude.png" class="assim-saude" width="176" height="74" alt="" loading="lazy">
+            <span>Assim Saúde <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+          </a>
+          <a class="carrier" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer" aria-label="Consultar Hapvida pelo WhatsApp">
+            <img src="assets/logos/hapvida.png" class="hapvida" width="176" height="74" alt="" loading="lazy">
+            <span>Hapvida <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+          </a>
+          <a class="carrier" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer" aria-label="Consultar MedSênior pelo WhatsApp">
+            <img src="assets/logos/medsenior.png" class="medsenior" width="176" height="74" alt="" loading="lazy">
+            <span>MedSênior <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+          </a>
+          <a class="carrier" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer" aria-label="Consultar Prevent Senior pelo WhatsApp">
+            <img src="assets/logos/prevent-senior.svg" class="prevent-senior" width="176" height="74" alt="" loading="lazy">
+            <span>Prevent Senior <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+          </a>
+        </div>
+      </div>
     </section>
 
-    <!-- Seção de Operadoras -->
-    <section id="operadoras" class="py-5 bg-light-subtle">
-        <div class="container py-4 text-center">
-            <span class="text-success fw-bold text-uppercase tracking-wider small">Parceiras Oficiais</span>
-            <h2 class="fw-bold text-dark mt-1 mb-3">Operadoras de Confiança</h2>
-            <p class="text-secondary mb-5 mx-auto" style="max-width: 600px;">Trabalho diretamente com as melhores e mais conceituadas operadoras do mercado brasileiro para garantir total segurança.</p>
-            
-            <div class="row row-cols-2 row-cols-md-4 g-4 align-items-center justify-content-center">
-                <div class="col">
-                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
-                        <span class="text-success">Bradesco Saúde</span>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
-                        <span class="text-success">SulAmérica</span>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
-                        <span class="text-success">Porto Seguro</span>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
-                        <span class="text-success">Amil</span>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
-                        <span class="text-success">Assim Saúde</span>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
-                        <span class="text-success">Hapvida</span>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
-                        <span class="text-success">Med Senior</span>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="operator-badge-card p-4 bg-white rounded-4 shadow-sm fw-bold text-dark h-100 d-flex align-items-center justify-content-center">
-                        <span class="text-success">Prevent Senior</span>
-                    </div>
-                </div>
-            </div>
+    <section class="section plans" id="planos" aria-labelledby="plans-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Planos de saúde</p>
+          <h2 id="plans-title">Para cada fase <em>da sua vida</em></h2>
         </div>
+        <div class="plan-grid">
+          <article class="plan reveal">
+            <div class="plan-photo">
+              <img src="assets/images/plano-familiar-900.webp" srcset="assets/images/plano-familiar-480.webp 480w, assets/images/plano-familiar-900.webp 900w" sizes="(min-width: 900px) 30vw, (min-width: 600px) 540px, 92vw" width="900" height="600" alt="Pais brincam com a filha ao ar livre" loading="lazy">
+            </div>
+            <div class="plan-copy">
+              <span class="plan-icon"><svg class="icon" aria-hidden="true"><use href="#i-users-round"></use></svg></span>
+              <h3>Individual e Familiar</h3>
+              <p>Compare opções individuais ou inclua sua família na busca pelo plano.</p>
+              <ul>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Cobertura regional ou nacional</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Consulta à rede de hospitais e clínicas</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Coparticipação conforme o plano</li>
+              </ul>
+              <a href="#cotacao" class="plan-link" data-profile="familiar">Cotar plano familiar <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            </div>
+          </article>
+          <article class="plan reveal">
+            <div class="plan-photo">
+              <img src="assets/images/terceira-idade-900.webp" srcset="assets/images/terceira-idade-480.webp 480w, assets/images/terceira-idade-900.webp 900w" sizes="(min-width: 900px) 30vw, (min-width: 600px) 540px, 92vw" width="900" height="600" alt="Casal de idosos dançando no jardim" loading="lazy">
+            </div>
+            <div class="plan-copy">
+              <span class="plan-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></span>
+              <h3>Terceira Idade</h3>
+              <p>Orientação individual para manter os cuidados que já fazem parte da sua rotina.</p>
+              <ul>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Comparação das redes de atendimento</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Condições para contratar</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Explicação de carências e reajustes</li>
+              </ul>
+              <a href="#cotacao" class="plan-link" data-profile="senior">Consultar planos para idosos <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            </div>
+          </article>
+          <article class="plan reveal">
+            <div class="plan-photo">
+              <img src="assets/images/empresarial-900.webp" srcset="assets/images/empresarial-480.webp 480w, assets/images/empresarial-900.webp 900w" sizes="(min-width: 900px) 30vw, (min-width: 600px) 540px, 92vw" width="900" height="600" alt="Equipe conversando ao redor de uma mesa de trabalho" loading="lazy">
+            </div>
+            <div class="plan-copy">
+              <span class="plan-icon"><svg class="icon" aria-hidden="true"><use href="#i-briefcase-business"></use></svg></span>
+              <h3>Empresarial e MEI</h3>
+              <p>Para quem trabalha por conta própria ou quer cuidar de uma equipe.</p>
+              <ul>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Opções para equipes e dependentes</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Análise das condições comerciais</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Orientação sobre quem pode aderir</li>
+              </ul>
+              <a href="#cotacao" class="plan-link" data-profile="empresa">Cotar plano empresarial <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Seção de Depoimentos -->
-    <section id="depoimentos" class="py-5 bg-white">
-        <div class="container py-4">
-            <div class="text-center mb-5">
-                <span class="text-success fw-bold text-uppercase tracking-wider small">Histórias Reais</span>
-                <h2 class="fw-bold text-dark mt-1">O Que Dizem Nossos Clientes</h2>
-                <p class="text-secondary">Depoimentos de quem confiou em nosso trabalho e consultoria</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-card p-4 rounded-4 testimonial-card">
-                        <div class="text-warning mb-3">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                        </div>
-                        <p class="text-secondary fst-italic mb-4">"A atenção que recebi da Rosane foi impecável. Consegui mudar meu plano para a terceira idade sem complicações e com total clareza em todas as explicações."</p>
-                        <h6 class="fw-bold text-dark mb-0">Dona Maria Helena</h6>
-                        <small class="text-muted">Cliente da Terceira Idade</small>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-card p-4 rounded-4 testimonial-card">
-                        <div class="text-warning mb-3">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                        </div>
-                        <p class="text-secondary fst-italic mb-4">"Excelente profissional! Nos ajudou a escolher o melhor plano familiar cabendo perfeitamente no nosso orçamento. Recomendo de olhos fechados."</p>
-                        <h6 class="fw-bold text-dark mb-0">Carlos Eduardo e Família</h6>
-                        <small class="text-muted">Plano Familiar</small>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-card p-4 rounded-4 testimonial-card">
-                        <div class="text-warning mb-3">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                        </div>
-                        <p class="text-secondary fst-italic mb-4">"Contratamos o plano PME com a Rosane e o suporte foi rápido e direto. Nada de robôs demorados. Atendimento nota 10!"</p>
-                        <h6 class="fw-bold text-dark mb-0">Renata Souza</h6>
-                        <small class="text-muted">Empresária PME</small>
-                    </div>
-                </div>
-            </div>
+    <section class="section quote-section" id="cotacao" aria-labelledby="quote-title">
+      <div class="wrap split">
+        <div class="quote-copy">
+          <p class="kicker">Cotação personalizada</p>
+          <h2 id="quote-title">Vamos encontrar <em>um plano para você?</em></h2>
+          <p>Responda algumas perguntas rápidas e receba uma orientação personalizada pelo WhatsApp.</p>
+          <a class="text-link" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer" data-message="Olá, Rosane! Vim pelo seu site e gostaria de solicitar uma cotação diretamente com você."><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg> Prefiro falar direto com a Rosane</a>
         </div>
+        <form id="quote" autocomplete="off" novalidate hidden>
+          <div class="progress-row">
+            <span id="step-label" aria-live="polite"></span>
+            <progress value="1" max="5" aria-label="Progresso da cotação"></progress>
+          </div>
+          <fieldset>
+            <legend tabindex="-1">Para quem é o plano?</legend>
+            <div class="choices profiles">
+              <label><input type="radio" name="profile" value="individual" required> <svg class="icon" aria-hidden="true"><use href="#i-user-round"></use></svg> <span>Para mim</span></label>
+              <label><input type="radio" name="profile" value="familiar" required> <svg class="icon" aria-hidden="true"><use href="#i-users-round"></use></svg> <span>Para minha família</span></label>
+              <label><input type="radio" name="profile" value="senior" required> <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg> <span>Para uma pessoa acima de 60 anos</span></label>
+              <label><input type="radio" name="profile" value="empresa" required> <svg class="icon" aria-hidden="true"><use href="#i-briefcase-business"></use></svg> <span>Para minha empresa ou MEI</span></label>
+            </div>
+          </fieldset>
+          <fieldset hidden>
+            <legend tabindex="-1">Quantas pessoas?</legend>
+            <div class="counter">
+              <button type="button" class="round" data-change="-1" aria-label="Diminuir quantidade"><svg class="icon" aria-hidden="true"><use href="#i-minus"></use></svg></button>
+              <input type="number" id="people" value="1" min="1" max="9999" step="1" inputmode="numeric" required aria-label="Quantidade de pessoas">
+              <button type="button" class="round" data-change="1" aria-label="Aumentar quantidade"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
+            </div>
+            <p class="hint">Se quiser, indique a faixa etária de cada pessoa.</p>
+            <div id="ages" class="fields"></div>
+            <div class="age-pages" hidden>
+              <button type="button" data-page="-1" class="text-link"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg> Anteriores</button>
+              <button type="button" data-page="1" class="text-link">Próximas <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></button>
+            </div>
+          </fieldset>
+          <fieldset hidden>
+            <legend tabindex="-1">Onde você mora?</legend>
+            <div class="fields location">
+              <label>Cidade<input id="city" required maxlength="80" placeholder="Ex. Rio de Janeiro" autocomplete="off"></label>
+              <label>Estado<select id="state" required>
+                <option value="">UF</option>
+                <option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option>
+                <option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option>
+                <option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option>
+                <option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option>
+                <option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option>
+                <option>SE</option><option>TO</option>
+              </select></label>
+            </div>
+          </fieldset>
+          <fieldset hidden>
+            <legend tabindex="-1">O que você prefere?</legend>
+            <div class="choices">
+              <label><input type="radio" name="preference" value="operadora" required>Tenho preferência por uma operadora</label>
+              <label><input type="radio" name="preference" value="comparar" required>Quero comparar diferentes opções</label>
+              <label><input type="radio" name="preference" value="trocar" required>Já possuo um plano e desejo trocar</label>
+            </div>
+            <label id="operator-field" hidden>Qual operadora?
+              <select id="operator"><option value="">Escolha uma operadora</option></select>
+            </label>
+          </fieldset>
+          <fieldset hidden>
+            <legend tabindex="-1">Confira sua cotação</legend>
+            <dl id="review"></dl>
+            <p class="hint">O WhatsApp abrirá com a mensagem pronta. Você pode revisá-la antes de enviar.</p>
+          </fieldset>
+          <p id="error" role="alert"></p>
+          <div class="form-buttons">
+            <button type="button" class="back" hidden><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg> Voltar</button>
+            <button type="submit" class="btn next"><span>Continuar</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+            <a id="send" class="btn" target="_blank" rel="noopener noreferrer" hidden><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg> Receber minha cotação pelo WhatsApp</a>
+          </div>
+          <p class="privacy-note"><svg class="icon" aria-hidden="true"><use href="#i-lock-keyhole"></use></svg> O site não salva suas respostas.</p>
+        </form>
+        <p class="fallback">Para solicitar sua cotação, envie pelo WhatsApp o tipo de plano, a quantidade de pessoas, a cidade e o estado.</p>
+      </div>
     </section>
 
-    <!-- Seção de Perguntas Frequentes (FAQ) -->
-    <section id="faq" class="py-5 bg-light-subtle">
-        <div class="container py-4">
-            <div class="text-center mb-5">
-                <span class="text-success fw-bold text-uppercase tracking-wider small">Tire Suas Dúvidas</span>
-                <h2 class="fw-bold text-dark mt-1">Perguntas Frequentes</h2>
-                <p class="text-secondary">Esclareça os principais pontos sobre contratação, carências e portabilidade</p>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="accordion shadow-card rounded-4 overflow-hidden border-0" id="faqAccordion">
-                        <!-- Pergunta 1 -->
-                        <div class="accordion-item border-0 border-bottom">
-                            <h2 class="accordion-header" id="headingOne">
-                                <button class="accordion-button fw-semibold py-3 px-4 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
-                                    Como funciona a portabilidade de carências?
-                                </button>
-                            </h2>
-                            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-secondary px-4 py-3">
-                                    A portabilidade permite que você mude de plano de saúde sem precisar cumprir novas carências, desde que o plano atual seja compatível e você cumpra os requisitos da ANS. Eu faço toda essa análise técnica de forma totalmente gratuita para você!
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Pergunta 2 -->
-                        <div class="accordion-item border-0 border-bottom">
-                            <h2 class="accordion-header" id="headingTwo">
-                                <button class="accordion-button collapsed fw-semibold py-3 px-4 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
-                                    Quais documentos são necessários para contratar um plano familiar?
-                                </button>
-                            </h2>
-                            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-secondary px-4 py-3">
-                                    Normalmente são necessários: RG, CPF e Comprovante de Residência do titular, além da certidão de nascimento ou casamento para dependentes. Entre em contato pelo WhatsApp para receber a lista personalizada e detalhada.
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Pergunta 3 -->
-                        <div class="accordion-item border-0">
-                            <h2 class="accordion-header" id="headingThree">
-                                <button class="accordion-button collapsed fw-semibold py-3 px-4 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
-                                    Existe plano de saúde empresarial para MEI?
-                                </button>
-                            </h2>
-                            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-secondary px-4 py-3">
-                                    Sim! O MEI (Microempreendedor Individual) pode contratar planos empresariais a partir de 2 vidas (geralmente o titular mais um dependente ou funcionário), com preços significativamente mais vantajosos que os planos individuais.
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="section about" id="sobre" aria-labelledby="about-title">
+      <div class="wrap split">
+        <div class="about-picture reveal">
+          <img src="assets/images/rosane-alves.webp" alt="Rosane Alves sorrindo" width="744" height="830" loading="lazy">
         </div>
+        <div>
+          <p class="kicker">Conheça sua corretora</p>
+          <h2 id="about-title">Olá, eu sou a <em>Rosane Alves.</em></h2>
+          <p>Sei que escolher um plano de saúde pode gerar muitas dúvidas. Por isso, começo ouvindo você. Quais hospitais quer ter por perto? Quem vai usar o plano? Quanto pretende investir por mês?</p>
+          <p>Com essas respostas, explico as diferenças entre as opções disponíveis e acompanho você durante a contratação. E, se surgir uma dúvida depois, você continua falando comigo.</p>
+          <p class="signature" aria-hidden="true">Rosane Alves</p>
+          <a class="btn" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg> Conversar comigo</a>
+        </div>
+      </div>
     </section>
 
-    <!-- Rodapé e Contato -->
-    <footer class="footer-section bg-dark text-white py-5">
-        <div class="container pt-3">
-            <div class="row gy-4 justify-content-between">
-                <div class="col-lg-4">
-                    <h5 class="fw-bold text-white mb-2">Rosane Alves</h5>
-                    <p class="text-white-50 small mb-4">Consultoria especializada em planos de saúde e seguros com foco em atendimento humanizado, transparente e dedicado a proteger você e quem você ama.</p>
-                </div>
-                <div class="col-lg-3">
-                    <h6 class="fw-bold mb-3 text-white">Navegação</h6>
-                    <ul class="list-unstyled text-white-50 small">
-                        <li class="mb-2"><a href="#inicio" class="text-decoration-none text-white-50">Início</a></li>
-                        <li class="mb-2"><a href="#sobre" class="text-decoration-none text-white-50">Sobre Mim</a></li>
-                        <li class="mb-2"><a href="#planos" class="text-decoration-none text-white-50">Planos</a></li>
-                        <li class="mb-2"><a href="#operadoras" class="text-decoration-none text-white-50">Operadoras</a></li>
-                        <li class="mb-2"><a href="#depoimentos" class="text-decoration-none text-white-50">Depoimentos</a></li>
-                        <li class="mb-2"><a href="#faq" class="text-decoration-none text-white-50">Dúvidas Frequentes</a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-4">
-                    <h6 class="fw-bold mb-3 text-white">Contato Direto</h6>
-                    <p class="text-white-50 small mb-2"><i class="fa-solid fa-phone me-2 text-success"></i>(21) 96454-1016</p>
-                    <p class="text-white-50 small mb-3"><i class="fa-solid fa-envelope me-2 text-success"></i>enasoralves@hotmail.com</p>
-                    <a href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" class="btn btn-success btn-sm rounded-pill px-4 fw-semibold shadow-sm">
-                        <i class="fa-brands fa-whatsapp me-2"></i>Abrir WhatsApp
-                    </a>
-                </div>
-            </div>
-            <hr class="border-secondary opacity-25 my-4">
-            <div class="text-center text-white-50 small">
-                <p class="mb-0">&copy; 2026 Rosane Alves - Todos os direitos reservados.</p>
-            </div>
+    <section class="section process" id="como-funciona" aria-labelledby="steps-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Como funciona</p>
+          <h2 id="steps-title">Seu novo plano <em>em quatro passos</em></h2>
         </div>
-    </footer>
+        <ol class="steps">
+          <li class="reveal">
+            <span aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-messages-square"></use></svg> 01</span>
+            <h3>Conte o que você precisa</h3>
+            <p>Entendo seu perfil, suas preferências e seu orçamento.</p>
+          </li>
+          <li class="reveal">
+            <span aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-list-checks"></use></svg> 02</span>
+            <h3>Receba opções personalizadas</h3>
+            <p>Apresento os planos disponíveis para suas necessidades.</p>
+          </li>
+          <li class="reveal">
+            <span aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-scale"></use></svg> 03</span>
+            <h3>Compare e escolha</h3>
+            <p>Explico as diferenças de cobertura, rede, carências e condições.</p>
+          </li>
+          <li class="reveal">
+            <span aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-heart-handshake"></use></svg> 04</span>
+            <h3>Conte com meu acompanhamento</h3>
+            <p>Oriento você na contratação e no pós-venda.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-    <!-- Botão Flutuante de WhatsApp -->
-    <a href="https://wa.me/5521964541016?text=Olá,%20Rosane!%20Estou%20no%20site%20e%20gostaria%20de%20tirar%20dúvidas." class="whatsapp-float shadow-lg" target="_blank" title="Fale comigo no WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
+    <section class="section why" aria-labelledby="why-title">
+      <div class="wrap">
+        <div>
+          <p class="kicker">Atendimento próximo</p>
+          <h2 id="why-title">Por que contar com uma corretora <em>especializada?</em></h2>
+        </div>
+        <ul class="reveal">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-message-circle-heart"></use></svg><div><h3>Atendimento direto</h3><p>Você fala comigo desde a primeira conversa.</p></div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-columns-2"></use></svg><div><h3>Comparação entre operadoras</h3><p>Confira o que muda na rede e nos custos.</p></div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-calendar-days"></use></svg><div><h3>Carências explicadas</h3><p>Saiba quando poderá usar cada serviço.</p></div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-clipboard-check"></use></svg><div><h3>Apoio na contratação</h3><p>Vamos revisar a proposta e os próximos passos.</p></div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-headset"></use></svg><div><h3>Suporte no pós-venda</h3><p>Conte comigo para esclarecer dúvidas de uso.</p></div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-sliders-horizontal"></use></svg><div><h3>Consultoria personalizada</h3><p>Suas prioridades orientam a escolha.</p></div></li>
+        </ul>
+      </div>
+    </section>
 
-    <!-- Bootstrap 5 JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Script Personalizado -->
-    <script src="script.js"></script>
+    <!-- Ativar somente após autorização dos clientes. Adicionar o link à navegação ao publicar. -->
+    <template id="depoimentos">
+      <section class="section wrap" aria-label="Depoimentos">
+        <h2>Quem já contou com a Rosane</h2>
+        <figure>
+          <blockquote></blockquote>
+          <figcaption><span class="iniciais"></span><strong class="cliente"></strong><span class="perfil"></span></figcaption>
+        </figure>
+      </section>
+    </template>
+
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap split">
+        <div>
+          <p class="kicker">Dúvidas frequentes</p>
+          <h2 id="faq-title">Ficou com <em>alguma dúvida?</em></h2>
+          <p>Separei as perguntas que mais ajudam na hora de comparar os planos. Se quiser conversar sobre o seu caso, estou à disposição.</p>
+          <a class="btn outline" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer" data-message="Olá, Rosane! Vim pelo site e gostaria de tirar uma dúvida sobre planos de saúde."><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg> Tirar dúvidas pelo WhatsApp</a>
+        </div>
+        <div class="questions">
+          <details name="faq">
+            <summary>Como escolher um plano de saúde? <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Comece pelos hospitais e laboratórios que você quer usar e pelas cidades onde precisa de atendimento. Depois compare a cobertura, as carências e o custo mensal, incluindo o que pode pagar ao usar o plano.</p>
+          </details>
+          <details name="faq">
+            <summary>Quanto custa um plano de saúde? <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>O valor depende de fatores como a faixa etária, a região, a rede de atendimento e o tipo de contratação. Na cotação, você pode comparar a mensalidade e os custos de uso de cada opção disponível.</p>
+          </details>
+          <details name="faq">
+            <summary>Como funciona a carência? <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>É o período de espera para usar determinadas coberturas após a contratação. Os prazos podem variar por serviço e contrato. Confira a proposta e as <a href="https://www.gov.br/ans/pt-br/assuntos/consumidor/carencia">orientações da ANS sobre carência</a>.</p>
+          </details>
+          <details name="faq">
+            <summary>Posso trocar de plano aproveitando carências? <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Em alguns casos, sim. A portabilidade depende dos requisitos da ANS e da compatibilidade entre os planos. Consulte o <a href="https://www.gov.br/ans/pt-br/acesso-a-informacao/guia-de-planos">Guia de Planos da ANS</a> e verifique sua situação antes de cancelar o plano atual.</p>
+          </details>
+          <details name="faq">
+            <summary>MEI pode contratar um plano empresarial? <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Sim. O MEI precisa comprovar pelo menos seis meses de atividade empresarial e manter o registro ativo. Também é preciso conferir as condições da oferta, inclusive quem pode entrar no plano. Consulte a <a href="https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/Cartilha_MEI_Empresrio_Individual_2025.pdf">cartilha da ANS para MEI (PDF)</a>.</p>
+          </details>
+          <details name="faq">
+            <summary>Como consultar a rede de hospitais? <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Procure o guia médico da operadora e selecione o nome exato do plano, a cidade e o tipo de atendimento. Dois planos da mesma operadora podem ter redes diferentes. Posso ajudar a conferir os hospitais que você prefere.</p>
+          </details>
+          <details name="faq">
+            <summary>Existem planos para pessoas acima de 60 anos? <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Sim. Podemos pesquisar opções na sua região e comparar a rede de atendimento, as carências e as regras de reajuste. Se você já tem um plano, vale avaliar também a possibilidade de portabilidade.</p>
+          </details>
+          <details name="faq">
+            <summary>Qual a diferença entre plano com e sem coparticipação? <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Com coparticipação, além da mensalidade, você paga uma parte do valor de certos atendimentos, conforme o contrato. Sem coparticipação, não há essa cobrança por utilização. Para comparar, pense em quantas consultas e exames costuma fazer. <a href="https://www.gov.br/ans/pt-br/publicidade-ans/contratacao-plano-de-saude">Veja as orientações da ANS para contratar</a>.</p>
+          </details>
+          <details name="faq">
+            <summary>Como solicitar uma cotação? <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Preencha o <a href="#cotacao">formulário de cotação</a> ou fale diretamente comigo pelo WhatsApp. Para começar, basta informar o perfil do plano, a quantidade de pessoas e a cidade. Não envie documentos ou informações de saúde.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="wrap">
+        <div>
+          <h2 id="closing-title">Vamos cuidar do que <em>realmente importa?</em></h2>
+          <p>Converse diretamente com Rosane Alves e descubra quais opções de planos de saúde estão disponíveis para você.</p>
+          <a class="btn light" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg> Falar com Rosane pelo WhatsApp</a>
+        </div>
+        <img src="assets/images/cuidado-1120.webp" srcset="assets/images/cuidado-640.webp 640w, assets/images/cuidado-1120.webp 1120w" sizes="(min-width: 900px) 50vw, 100vw" width="1120" height="1680" alt="Pais e filha juntos à luz do sol" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="#inicio">
+          <img src="assets/icons/ra.svg" width="66" height="52" alt="">
+          <span>Rosane Alves<small>Consultoria em Saúde &amp; Seguros</small></span>
+        </a>
+          <p>Orientação para escolher um plano de saúde para você, sua família ou sua empresa.</p>
+        </div>
+        <nav aria-label="Navegação no rodapé">
+          <h2>Navegação</h2>
+          <a href="#inicio">Início</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#planos">Planos</a>
+          <a href="#operadoras">Operadoras</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#faq">Dúvidas</a>
+        </nav>
+        <nav aria-label="Tipos de planos">
+          <h2>Planos</h2>
+          <a href="#cotacao" data-profile="familiar">Individual e Familiar</a>
+          <a href="#cotacao" data-profile="senior">Terceira Idade</a>
+          <a href="#cotacao" data-profile="empresa">Empresarial e MEI</a>
+          <a href="#cotacao">Solicitar cotação</a>
+        </nav>
+        <div class="contacts">
+          <h2>Contato</h2>
+          <a href="tel:+5521964541016"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg> (21) 96454-1016</a>
+          <a href="mailto:enasoralves@hotmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg> enasoralves@hotmail.com</a>
+          <a href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg> Falar no WhatsApp</a>
+        </div>
+      </div>
+      <details id="privacidade">
+        <summary>Política de privacidade <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <p>Este site não usa cookies de publicidade, ferramentas de rastreamento nem banco de dados. A hospedagem pode processar dados técnicos de acesso, como o endereço IP.</p>
+        <p>O formulário usa suas respostas apenas nesta página para montar o resumo. Ao escolher abrir o WhatsApp, o texto é incluído no link e compartilhado com a plataforma, que tem política de privacidade própria. O link pode aparecer no histórico do navegador. Só recebo a mensagem quando você confirma o envio no WhatsApp.</p>
+        <p>Uso as informações que você enviar para responder à sua solicitação e orientar a cotação. Não inclua documentos nem informações clínicas. Para dúvidas sobre seus dados, fale com Rosane Alves pelo e-mail <a href="mailto:enasoralves@hotmail.com">enasoralves@hotmail.com</a>.</p>
+      </details>
+      <div class="footnote">
+        <p>© <span id="year">2026</span> Rosane Alves. Todos os direitos reservados.</p>
+        <a href="#inicio">Voltar ao topo <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
+      </div>
+    </div>
+  </footer>
+  <a class="floating-wa" href="https://wa.me/5521964541016" target="_blank" rel="noopener noreferrer" aria-label="Fale com a Rosane pelo WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg> <span>Fale com a Rosane</span></a>
+
+  <!-- Ícones Lucide e WhatsApp (Font Awesome). Licenças em assets/icons. -->
+  <svg class="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-columns-2" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /><path d="M12 3v18" /></symbol>
+    <symbol id="i-whatsapp" viewBox="0 32 448 448" fill="currentColor" stroke="none"><path d="M380.9 97.1c-41.9-42-97.7-65.1-157-65.1-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480 117.7 449.1c32.4 17.7 68.9 27 106.1 27l.1 0c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6zM325.1 300.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol>
+    <symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z" /><path d="M21 16v2a4 4 0 0 1-4 4h-5" /></symbol>
+    <symbol id="i-clipboard-check" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="m9 14 2 2 4-4" /></symbol>
+    <symbol id="i-hand-heart" viewBox="0 0 24 24"><path d="M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16" /><path d="m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95" /><path d="m2 15 6 6" /><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91" /></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></symbol>
+    <symbol id="i-users-round" viewBox="0 0 24 24"><path d="M18 21a8 8 0 0 0-16 0" /><circle cx="10" cy="8" r="5" /><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" /></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></symbol>
+    <symbol id="i-briefcase-business" viewBox="0 0 24 24"><path d="M12 12h.01" /><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" /><path d="M22 13a18.15 18.15 0 0 1-20 0" /><rect width="20" height="14" x="2" y="6" rx="2" /></symbol>
+    <symbol id="i-user-round" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5" /><path d="M20 21a8 8 0 0 0-16 0" /></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" /></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="M12 5v14" /></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></symbol>
+    <symbol id="i-lock-keyhole" viewBox="0 0 24 24"><circle cx="12" cy="16" r="1" /><rect x="3" y="10" width="18" height="12" rx="2" /><path d="M7 10V7a5 5 0 0 1 10 0v3" /></symbol>
+    <symbol id="i-messages-square" viewBox="0 0 24 24"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /></symbol>
+    <symbol id="i-list-checks" viewBox="0 0 24 24"><path d="M13 5h8" /><path d="M13 12h8" /><path d="M13 19h8" /><path d="m3 17 2 2 4-4" /><path d="m3 7 2 2 4-4" /></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18" /><path d="m19 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" /><path d="m5 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M7 21h10" /></symbol>
+    <symbol id="i-heart-handshake" viewBox="0 0 24 24"><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762" /></symbol>
+    <symbol id="i-message-circle-heart" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /><path d="M7.828 13.07A3 3 0 0 1 12 8.764a3 3 0 0 1 5.004 2.224 3 3 0 0 1-.832 2.083l-3.447 3.62a1 1 0 0 1-1.45-.001z" /></symbol>
+    <symbol id="i-calendar-days" viewBox="0 0 24 24"><path d="M8 2v3" /><path d="M16 2v3" /><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /><path d="M8 13h.01" /><path d="M12 13h.01" /><path d="M16 13h.01" /><path d="M8 17h.01" /><path d="M12 17h.01" /><path d="M16 17h.01" /></symbol>
+    <symbol id="i-sliders-horizontal" viewBox="0 0 24 24"><path d="M10 5H3" /><path d="M12 19H3" /><path d="M14 3v4" /><path d="M16 17v4" /><path d="M21 12h-9" /><path d="M21 19h-5" /><path d="M21 5h-7" /><path d="M8 10v4" /><path d="M8 12H3" /></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" /><path d="M12 19V5" /></symbol>
+  </svg>
 </body>
 </html>
